@@ -1202,6 +1202,19 @@
    "checked": "2026-12-04"
   },
   {
+   "name": "AllPeople",
+   "website": "https://allpeople.com/",
+   "rights_url": "https://allpeople.com/removal",
+   "evidence": "https://allpeople.com/",
+   "only": [
+    "california",
+    "new_jersey",
+    "us_other"
+   ],
+   "business": true,
+   "checked": "2026-12-14"
+  },
+  {
    "name": "Alumni US",
    "website": "https://alumnius.net",
    "rights_url": "https://alumnius.net/opt-out",
@@ -2439,7 +2452,6 @@
   "Affluense.ai": "Read 2026-12-05. Wealth-prospect SaaS for enterprise customers in India and Singapore; no single sentence on its pages says it sells or shows data about named people.",
   "AllAreaCodes (allareacodes.com)": "Tried 2026-12-05. Home page and privacy page returned status 403.",
   "AllHighSchools.com": "Tried 2026-12-05. Status 403 on home page.",
-  "AllPeople (allpeople.com)": "Tried 2026-12-05. Status 403 on home page.",
   "AllPeople.biz": "Tried 2026-12-05. Directory of business contacts for India; the privacy and removal pages returned 403.",
   "Amedisys, Inc. (amedisys.com)": "Read 2026-12-05. Home health and hospice care provider, not a data broker.",
   "Anymail Finder (anymailfinder.com)": "Read 2026-12-05. A business email finder with an Opt Out link in its footer; the page behind it and a privacy address were not reached, so no removal route was read.",
